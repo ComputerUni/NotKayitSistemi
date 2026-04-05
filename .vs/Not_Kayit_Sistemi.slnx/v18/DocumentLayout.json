@@ -1,0 +1,191 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D1123F2-6A31-C669-0447-CEDAB8FA8466}|Not_Kayit_Sistemi.csproj|c:\\users\\burhan\\desktop\\c#\\not_kayit_sistemi\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{7D1123F2-6A31-C669-0447-CEDAB8FA8466}|Not_Kayit_Sistemi.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D1123F2-6A31-C669-0447-CEDAB8FA8466}|Not_Kayit_Sistemi.csproj|c:\\users\\burhan\\desktop\\c#\\not_kayit_sistemi\\frmogretmendetay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D1123F2-6A31-C669-0447-CEDAB8FA8466}|Not_Kayit_Sistemi.csproj|solutionrelative:frmogretmendetay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D1123F2-6A31-C669-0447-CEDAB8FA8466}|Not_Kayit_Sistemi.csproj|c:\\users\\burhan\\desktop\\c#\\not_kayit_sistemi\\frmogretmendetay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7D1123F2-6A31-C669-0447-CEDAB8FA8466}|Not_Kayit_Sistemi.csproj|solutionrelative:frmogretmendetay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F4C25D-C2F7-4341-AF88-DA904D0959AC}|Not_Kayit_Sistemi.csproj|C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\frmogretmendetay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8F4C25D-C2F7-4341-AF88-DA904D0959AC}|Not_Kayit_Sistemi.csproj|solutionrelative:frmogretmendetay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D1123F2-6A31-C669-0447-CEDAB8FA8466}|Not_Kayit_Sistemi.csproj|c:\\users\\burhan\\desktop\\c#\\not_kayit_sistemi\\frmgiris.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D1123F2-6A31-C669-0447-CEDAB8FA8466}|Not_Kayit_Sistemi.csproj|solutionrelative:frmgiris.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D1123F2-6A31-C669-0447-CEDAB8FA8466}|Not_Kayit_Sistemi.csproj|c:\\users\\burhan\\desktop\\c#\\not_kayit_sistemi\\frmgiris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D1123F2-6A31-C669-0447-CEDAB8FA8466}|Not_Kayit_Sistemi.csproj|solutionrelative:frmgiris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D1123F2-6A31-C669-0447-CEDAB8FA8466}|Not_Kayit_Sistemi.csproj|c:\\users\\burhan\\desktop\\c#\\not_kayit_sistemi\\frmgiris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7D1123F2-6A31-C669-0447-CEDAB8FA8466}|Not_Kayit_Sistemi.csproj|solutionrelative:frmgiris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D1123F2-6A31-C669-0447-CEDAB8FA8466}|Not_Kayit_Sistemi.csproj|c:\\users\\burhan\\desktop\\c#\\not_kayit_sistemi\\frmogrencidetay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D1123F2-6A31-C669-0447-CEDAB8FA8466}|Not_Kayit_Sistemi.csproj|solutionrelative:frmogrencidetay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D1123F2-6A31-C669-0447-CEDAB8FA8466}|Not_Kayit_Sistemi.csproj|c:\\users\\burhan\\desktop\\c#\\not_kayit_sistemi\\frmogrencidetay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7D1123F2-6A31-C669-0447-CEDAB8FA8466}|Not_Kayit_Sistemi.csproj|solutionrelative:frmogrencidetay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8F4C25D-C2F7-4341-AF88-DA904D0959AC}|Not_Kayit_Sistemi.csproj|C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\frmogrencidetay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8F4C25D-C2F7-4341-AF88-DA904D0959AC}|Not_Kayit_Sistemi.csproj|solutionrelative:frmogrencidetay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-04-05T11:38:05.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmOgretmenDetay.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\FrmOgretmenDetay.cs",
+              "RelativeDocumentMoniker": "FrmOgretmenDetay.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\FrmOgretmenDetay.cs",
+              "RelativeToolTip": "FrmOgretmenDetay.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAkwDsAAACCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T10:36:31.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmOgretmenDetay.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\FrmOgretmenDetay.cs",
+              "RelativeDocumentMoniker": "FrmOgretmenDetay.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\FrmOgretmenDetay.cs [Tasar\u0131m]",
+              "RelativeToolTip": "FrmOgretmenDetay.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T09:22:37.871Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmOgrenciDetay.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\FrmOgrenciDetay.cs",
+              "RelativeDocumentMoniker": "FrmOgrenciDetay.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\FrmOgrenciDetay.cs [Tasar\u0131m]",
+              "RelativeToolTip": "FrmOgrenciDetay.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T09:22:47.827Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmOgrenciDetay.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\FrmOgrenciDetay.cs",
+              "RelativeDocumentMoniker": "FrmOgrenciDetay.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\FrmOgrenciDetay.cs",
+              "RelativeToolTip": "FrmOgrenciDetay.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAswBoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T09:22:52.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmGiris.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\FrmGiris.cs",
+              "RelativeDocumentMoniker": "FrmGiris.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\FrmGiris.cs",
+              "RelativeToolTip": "FrmGiris.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T09:18:20.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmGiris.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\FrmGiris.cs",
+              "RelativeDocumentMoniker": "FrmGiris.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\FrmGiris.cs [Tasar\u0131m]",
+              "RelativeToolTip": "FrmGiris.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T09:21:28.399Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmGiris.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\FrmGiris.Designer.cs",
+              "RelativeDocumentMoniker": "FrmGiris.Designer.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\FrmGiris.Designer.cs",
+              "RelativeToolTip": "FrmGiris.Designer.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAawGUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T09:19:44.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmOgretmenDetay.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\FrmOgretmenDetay.cs",
+              "RelativeDocumentMoniker": "FrmOgretmenDetay.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\FrmOgretmenDetay.cs [Tasar\u0131m]",
+              "RelativeToolTip": "FrmOgretmenDetay.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T08:58:16.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrmOgrenciDetay.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\FrmOgrenciDetay.cs",
+              "RelativeDocumentMoniker": "FrmOgrenciDetay.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\C#\\Not_Kayit_Sistemi\\FrmOgrenciDetay.cs [Tasar\u0131m]",
+              "RelativeToolTip": "FrmOgrenciDetay.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T08:49:37.423Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
